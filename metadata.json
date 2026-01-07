@@ -1,0 +1,7 @@
+{
+  "name": "Star Garments - Elite Bridal Men's Couture",
+  "description": "A premium, interactive shopping experience for men's bridal wear, featuring AI-powered styling assistance and a luxury interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
